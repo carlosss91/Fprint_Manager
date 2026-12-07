@@ -69,25 +69,25 @@ Run it directly:
 ### Flatpak Packaging (Flathub)
 
 Included packaging files:
-- `flatpak/io.github.carlosss91.fprintmanager.yml` (Source-build Flatpak manifest on `org.freedesktop.Platform` `25.08` + `org.freedesktop.Sdk.Extension.llvm20`)
+- `flatpak/io.github.carlosss91.Fprint_Manager.yml` (Source-build Flatpak manifest on `org.freedesktop.Platform` `25.08` + `org.freedesktop.Sdk.Extension.llvm20`)
 - `flatpak/pubspec-sources.json` (Offline `pub.dev` dependencies from `pubspec.lock`)
-- `flatpak/io.github.carlosss91.fprintmanager.local.yml` (Fast local-bundle manifest for testing)
-- `data/io.github.carlosss91.fprintmanager.desktop`
-- `data/io.github.carlosss91.fprintmanager.metainfo.xml`
-- `data/icons/io.github.carlosss91.fprintmanager.svg`
+- `flatpak/io.github.carlosss91.Fprint_Manager.local.yml` (Fast local-bundle manifest for testing)
+- `data/io.github.carlosss91.Fprint_Manager.desktop`
+- `data/io.github.carlosss91.Fprint_Manager.metainfo.xml`
+- `data/icons/io.github.carlosss91.Fprint_Manager.svg`
 
 #### Validate metadata & build Flatpak locally
 
 ```bash
 # 1. Validate .desktop and AppStream MetaInfo
-desktop-file-validate data/io.github.carlosss91.fprintmanager.desktop
-appstreamcli validate --no-net --pedantic data/io.github.carlosss91.fprintmanager.metainfo.xml
+desktop-file-validate data/io.github.carlosss91.Fprint_Manager.desktop
+appstreamcli validate --no-net --pedantic data/io.github.carlosss91.Fprint_Manager.metainfo.xml
 
 # 2. Build and install locally from the release bundle
-flatpak-builder --user --install --force-clean build-flatpak flatpak/io.github.carlosss91.fprintmanager.local.yml
+flatpak-builder --user --install --force-clean build-flatpak flatpak/io.github.carlosss91.Fprint_Manager.local.yml
 
 # 3. Run inside the Flatpak sandbox
-flatpak run io.github.carlosss91.fprintmanager
+flatpak run io.github.carlosss91.Fprint_Manager
 ```
 
 ### Support & Monetization Configuration
@@ -169,25 +169,25 @@ Para ejecutarlo directamente:
 ### Empaquetado Flatpak (Flathub)
 
 Los archivos de empaquetado incluidos son:
-- `flatpak/io.github.carlosss91.fprintmanager.yml` (Manifiesto Flatpak desde fuentes sobre `org.freedesktop.Platform` `25.08` + `org.freedesktop.Sdk.Extension.llvm20`)
+- `flatpak/io.github.carlosss91.Fprint_Manager.yml` (Manifiesto Flatpak desde fuentes sobre `org.freedesktop.Platform` `25.08` + `org.freedesktop.Sdk.Extension.llvm20`)
 - `flatpak/pubspec-sources.json` (Dependencias `pub.dev` offline extraídas de `pubspec.lock`)
-- `flatpak/io.github.carlosss91.fprintmanager.local.yml` (Manifiesto rápido para pruebas locales con el bundle)
-- `data/io.github.carlosss91.fprintmanager.desktop`
-- `data/io.github.carlosss91.fprintmanager.metainfo.xml`
-- `data/icons/io.github.carlosss91.fprintmanager.svg`
+- `flatpak/io.github.carlosss91.Fprint_Manager.local.yml` (Manifiesto rápido para pruebas locales con el bundle)
+- `data/io.github.carlosss91.Fprint_Manager.desktop`
+- `data/io.github.carlosss91.Fprint_Manager.metainfo.xml`
+- `data/icons/io.github.carlosss91.Fprint_Manager.svg`
 
 #### Validar metadatos y construir Flatpak en local
 
 ```bash
 # 1. Validar .desktop y AppStream MetaInfo
-desktop-file-validate data/io.github.carlosss91.fprintmanager.desktop
-appstreamcli validate --no-net --pedantic data/io.github.carlosss91.fprintmanager.metainfo.xml
+desktop-file-validate data/io.github.carlosss91.Fprint_Manager.desktop
+appstreamcli validate --no-net --pedantic data/io.github.carlosss91.Fprint_Manager.metainfo.xml
 
 # 2. Construir e instalar localmente desde el bundle release
-flatpak-builder --user --install --force-clean build-flatpak flatpak/io.github.carlosss91.fprintmanager.local.yml
+flatpak-builder --user --install --force-clean build-flatpak flatpak/io.github.carlosss91.Fprint_Manager.local.yml
 
 # 3. Probar dentro del sandbox Flatpak
-flatpak run io.github.carlosss91.fprintmanager
+flatpak run io.github.carlosss91.Fprint_Manager
 ```
 
 ### Monetización y configuración personal

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.carlosss91.fprintmanager</id>
+  <id>io.github.carlosss91.Fprint_Manager</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
 
@@ -12,7 +12,7 @@
     <name>Carlos</name>
   </developer>
 
-  <launchable type="desktop-id">io.github.carlosss91.fprintmanager.desktop</launchable>
+  <launchable type="desktop-id">io.github.carlosss91.Fprint_Manager.desktop</launchable>
   <provides>
     <binary>fprint_manager</binary>
   </provides>

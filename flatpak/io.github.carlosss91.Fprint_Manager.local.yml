@@ -1,4 +1,4 @@
-id: io.github.carlosss91.fprintmanager
+id: io.github.carlosss91.Fprint_Manager
 runtime: io.elementary.Platform
 runtime-version: '8.2'
 sdk: io.elementary.Sdk
@@ -25,20 +25,20 @@ modules:
         exec /app/lib/fprint_manager/fprint_manager "$@"
         EOF
       - chmod +x /app/bin/fprint_manager
-      - install -Dm644 data/io.github.carlosss91.fprintmanager.desktop /app/share/applications/io.github.carlosss91.fprintmanager.desktop
-      - install -Dm644 data/io.github.carlosss91.fprintmanager.metainfo.xml /app/share/metainfo/io.github.carlosss91.fprintmanager.metainfo.xml
-      - install -Dm644 data/icons/io.github.carlosss91.fprintmanager.svg /app/share/icons/hicolor/scalable/apps/io.github.carlosss91.fprintmanager.svg
+      - install -Dm644 data/io.github.carlosss91.Fprint_Manager.desktop /app/share/applications/io.github.carlosss91.Fprint_Manager.desktop
+      - install -Dm644 data/io.github.carlosss91.Fprint_Manager.metainfo.xml /app/share/metainfo/io.github.carlosss91.Fprint_Manager.metainfo.xml
+      - install -Dm644 data/icons/io.github.carlosss91.Fprint_Manager.svg /app/share/icons/hicolor/scalable/apps/io.github.carlosss91.Fprint_Manager.svg
     sources:
       - type: dir
         path: ../build/linux/x64/release/bundle
         dest: bundle
       - type: file
-        path: ../data/io.github.carlosss91.fprintmanager.desktop
+        path: ../data/io.github.carlosss91.Fprint_Manager.desktop
         dest: data
       - type: file
-        path: ../data/io.github.carlosss91.fprintmanager.metainfo.xml
+        path: ../data/io.github.carlosss91.Fprint_Manager.metainfo.xml
         dest: data
       - type: file
-        path: ../data/icons/io.github.carlosss91.fprintmanager.svg
+        path: ../data/icons/io.github.carlosss91.Fprint_Manager.svg
         dest: data/icons
 
